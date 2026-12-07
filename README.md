@@ -35,6 +35,7 @@ npm start          # Expo dev server (press i / a / w)
 npm test           # Jest unit tests for the dosing engine, scorecards and search
 npm run typecheck  # tsc --noEmit
 npm run export:web # static web build in dist/
+npm run build:android # Expo cloud build of an installable Android APK (works without Git)
 ```
 
 The app uses Reanimated (a NativeWind requirement), so use a development build (`npx expo run:ios|android` or `eas build --profile development`) if your Expo Go version doesn't match SDK 58.
